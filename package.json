@@ -1,0 +1,12 @@
+{
+  "name": "filtro-moderacao-site",
+  "version": "1.0.0",
+  "description": "Filtro de palavras anti-burla para sites (Express)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
